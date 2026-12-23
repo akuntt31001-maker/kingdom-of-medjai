@@ -1,0 +1,6 @@
+{
+  "name": "KINGDOM OF MEDJAI",
+  "description": "Offline 3D isometric medieval fantasy kingdom-building strategy game featuring custom OpenGL 3D world, camera pan & pinch zoom, interactive build grid, 9 unique buildings, economy system, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
